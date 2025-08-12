@@ -32,7 +32,7 @@ export default function Home() {
               </a>
 
               <a
-                href="#project"
+                href="#projects"
                 className="px-6 py-3 bg-yellow-400 text-gray-900 font-semibold rounded-lg hover:bg-yellow-500 transition text-center"
               >
                 View My Work

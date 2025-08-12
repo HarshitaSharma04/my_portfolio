@@ -3,7 +3,7 @@ import React from "react";
 function Projects() {
   return (
     <section
-      id="project"
+      id="projects"
       className="pt-24 min-h-screen px-6 py-10 md:px-10 bg-gray-900 text-white"
     >
       <h1 className="text-3xl sm:text-4xl font-bold mb-12 text-center">
