@@ -58,7 +58,7 @@ function Projects() {
       </div>
 
       {/* E-commerce App */}
-      <div className="mb-16 p-6 bg-gray-800 rounded-lg shadow-lg max-w-5xl mx-auto">
+      {/* <div className="mb-16 p-6 bg-gray-800 rounded-lg shadow-lg max-w-5xl mx-auto">
         <div className="flex flex-col md:flex-row items-center gap-6 md:gap-8">
           <div className="w-full md:w-1/3 h-48 md:h-48 bg-gray-700 flex items-center justify-center rounded">
             <p className="text-xl">🛒 E-commerce App Image</p>
@@ -80,7 +80,7 @@ function Projects() {
             </p>
           </div>
         </div>
-      </div>
+      </div> */}
     </section>
   );
 }

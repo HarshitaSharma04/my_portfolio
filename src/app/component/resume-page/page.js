@@ -98,7 +98,7 @@ function ResumePage() {
           <div className="space-y-12 pl-12 relative">
             {[ 
               {
-                title: "MERN Stack Web Developer Intern - Chandigarh, India",
+                title: "MERN Stack Web Developer Intern - Artzen Technologies,Chandigarh, India",
                 duration: "March 2025 - Present",
               },
               {
