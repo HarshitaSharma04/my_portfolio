@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image"; // ✅ import Image from next/image
 
 function AboutPage() {
   return (
@@ -10,12 +11,17 @@ function AboutPage() {
         <div className="max-w-6xl mx-auto flex flex-col lg:flex-row gap-12">
           {/* Left section */}
           <div className="flex flex-col items-center lg:items-start lg:w-1/3 space-y-8 max-w-xs lg:max-w-none mx-auto lg:mx-0">
-            <img
+            {/* ✅ Replaced <img> with <Image /> */}
+            <Image
               src="/bg-image.jpg"
               alt="Profile"
-              className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4"
+              width={160} // w-40 = 160px
+              height={160} // h-40 = 160px
+              className="w-40 h-40 rounded-full object-cover shadow-md border-4 border-white"
               style={{ borderColor: "rgb(255,189,57)" }}
+              priority // 🚀 optimize for faster load
             />
+
             <div className="space-y-3 text-gray-300 text-sm md:text-base text-center lg:text-left">
               <p>
                 <strong style={{ color: "rgb(255,189,57)" }}>Job Role:</strong>{" "}
@@ -77,7 +83,7 @@ function AboutPage() {
               About Me
             </h1>
             <p className="leading-relaxed text-base md:text-lg mb-8 text-gray-300 max-w-none md:max-w-full text-center lg:text-left">
-              I am a passionate frontend developer with a keen interest in
+              I&apos;m a passionate frontend developer with a keen interest in
               building modern web applications using React and Next.js. Skilled
               in JavaScript, CSS frameworks like Tailwind CSS, and UI libraries
               such as Material UI. Continuously learning and improving my skills
@@ -106,7 +112,8 @@ function AboutPage() {
                     <strong>Domain:</strong> Information Technology
                   </li>
                   <li>
-                    <strong>Other Skills:</strong> Version Control, Vercel, Problem Solving
+                    <strong>Other Skills:</strong> Version Control, Vercel,
+                    Problem Solving
                   </li>
                 </ul>
               </div>

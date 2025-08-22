@@ -2,6 +2,7 @@ import AboutPage from "./component/about-page/page";
 import Contact from "./component/contact-page/page";
 import Projects from "./component/project-page/page";
 import ResumePage from "./component/resume-page/page";
+import Image from "next/image"; // ✅ import Image
 
 export default function Home() {
   return (
@@ -14,7 +15,8 @@ export default function Home() {
               <h2>Hello!</h2>
             </div>
             <div className="font-extrabold text-4xl sm:text-5xl md:text-6xl leading-tight text-gray-900">
-              <h1>I'm Harshita Sharma</h1>
+              {/* ✅ single quote fixed with &apos; */}
+              <h1>I&apos;m Harshita Sharma</h1>
             </div>
             <div className="text-2xl sm:text-3xl font-normal text-gray-800">
               <h3>A Frontend Developer</h3>
@@ -42,10 +44,14 @@ export default function Home() {
 
           {/* Right image block */}
           <div className="flex justify-center items-center flex-1">
-            <img
+            {/* ✅ Replaced <img> with <Image /> */}
+            <Image
               src="/bg-image.jpg"
               alt="profile-image"
-              className="w-48 h-48 sm:w-64 sm:h-64 md:w-80 md:h-80 rounded-full object-cover shadow-md border-4 border-white"
+              width={320}
+              height={320}
+              className="w-80 h-80 rounded-full object-cover shadow-md border-4 border-white"
+              priority
             />
           </div>
         </div>
